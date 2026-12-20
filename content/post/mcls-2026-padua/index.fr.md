@@ -3,7 +3,7 @@ title: Le laboratoire au congrès MCLS 2026 à Padoue
 summary: Charlotte, Morgane et Jérôme ont présenté les travaux du laboratoire au congrès annuel de la Mathematical Cognition and Learning Society.
 date: 2026-06-25
 authors:
-  - admin
+  - jerome-prado
 tags:
   - Congrès
 featured: false

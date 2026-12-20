@@ -3,7 +3,7 @@ title: "Une journée dans la vie d'une personne dyscalculique : une série de je
 summary: Six petits jeux conçus pour faire ressentir aux enfants comme aux adultes ce qui rend les nombres difficiles pour les personnes dyscalculiques.
 date: 2026-07-22
 authors:
-  - admin
+  - jerome-prado
 tags:
   - Dyscalculie
   - Médiation scientifique

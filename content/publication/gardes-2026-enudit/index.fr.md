@@ -5,7 +5,7 @@ authors:
 - Marie-Line Gardes
 - Marie-Caroline Croset
 - A. Samson
-- Jérôme Prado
+- J. Prado
 date: '2026-01-01'
 publishDate: '2026-10-29T09:28:52.391754Z'
 publication_types:

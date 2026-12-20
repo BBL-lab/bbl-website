@@ -3,7 +3,7 @@ title: "Inégalités scolaires : un nouvel ouvrage entre sociologie et psycholog
 summary: Notre ouvrage collectif sur les inégalités scolaires, qui fait dialoguer sociologues et psychologues cognitivistes, paraît aux Presses Universitaires de Lyon le 24 septembre.
 date: 2026-07-24
 authors:
-  - admin
+  - jerome-prado
 tags:
   - Livres
   - Inégalités scolaires

@@ -3,7 +3,7 @@ title: 'A day in the life of a person with dyscalculia: a series of games'
 summary: Six short games designed to help children and adults experience what makes numbers difficult for people with dyscalculia.
 date: 2026-07-22
 authors:
-  - admin
+  - jerome-prado
 tags:
   - Dyscalculia
   - Outreach

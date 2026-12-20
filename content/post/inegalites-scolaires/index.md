@@ -3,7 +3,7 @@ title: 'Inégalités scolaires: a new book bridging sociology and cognitive psyc
 summary: Our co-edited volume on educational inequalities, bringing sociologists and cognitive psychologists into direct dialogue, is published by the Presses Universitaires de Lyon on 24 September.
 date: 2026-07-24
 authors:
-  - admin
+  - jerome-prado
 tags:
   - Books
   - Educational inequalities

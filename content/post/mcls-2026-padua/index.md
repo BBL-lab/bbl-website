@@ -3,7 +3,7 @@ title: The lab at MCLS 2026 in Padua
 summary: Charlotte, Morgane and Jérôme presented the lab's work at the annual meeting of the Mathematical Cognition and Learning Society.
 date: 2026-06-25
 authors:
-  - admin
+  - jerome-prado
 tags:
   - Conferences
 featured: false

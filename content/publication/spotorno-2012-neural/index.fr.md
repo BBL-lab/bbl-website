@@ -8,7 +8,7 @@ authors:
 - J.-B. Van der Henst
 - I. A. Noveck
 date: '2012-01-01'
-publishDate: '2026-10-29T09:28:52.826053Z'
+publishDate: '2026-12-20T16:31:53.544284Z'
 publication_types:
 - article-journal
 publication: '*NeuroImage*'

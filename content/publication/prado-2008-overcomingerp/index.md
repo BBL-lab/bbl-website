@@ -7,7 +7,7 @@ authors:
 - A. Cheylus
 - I. A. Noveck
 date: '2008-01-01'
-publishDate: '2026-10-29T09:28:52.897893Z'
+publishDate: '2026-12-20T16:31:53.604183Z'
 publication_types:
 - article-journal
 publication: '*Neuropsychologia*'

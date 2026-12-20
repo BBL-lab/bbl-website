@@ -5,7 +5,7 @@ authors:
 - J.-B. Van der Henst
 - I. A. Noveck
 date: '2008-01-01'
-publishDate: '2026-10-29T09:28:52.891344Z'
+publishDate: '2026-12-20T16:31:53.599801Z'
 publication_types:
 - article-journal
 publication: '*Quarterly Journal of Experimental Psychology*'

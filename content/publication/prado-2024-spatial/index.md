@@ -4,7 +4,7 @@ authors:
 - J. Prado
 - A. Knops
 date: '2024-01-01'
-publishDate: '2026-10-29T09:28:52.471321Z'
+publishDate: '2026-12-20T16:31:53.141114Z'
 publication_types:
 - article-journal
 publication: '*Psychonomic Bulletin & Review*'

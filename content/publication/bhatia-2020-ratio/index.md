@@ -10,7 +10,7 @@ authors:
 - M.-L. Gardes
 - J. Prado
 date: '2020-01-01'
-publishDate: '2026-10-29T09:28:52.643656Z'
+publishDate: '2026-12-20T16:31:53.306895Z'
 publication_types:
 - article-journal
 publication: '*Quarterly Journal of Experimental Psychology*'

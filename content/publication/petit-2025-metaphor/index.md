@@ -8,7 +8,7 @@ authors:
 - J. Prado
 - I. A. Noveck
 date: '2025-01-01'
-publishDate: '2026-10-29T09:28:52.438629Z'
+publishDate: '2026-12-20T16:31:53.115681Z'
 publication_types:
 - article-journal
 publication: '*Journal of Experimental Psychology: Learning, Memory, and Cognition*'

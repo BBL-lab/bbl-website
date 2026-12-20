@@ -4,7 +4,7 @@ title: 'The Interplay Between Learning Arithmetic and Learning to Read: Insights
 authors:
 - J. Prado
 date: '2018-01-01'
-publishDate: '2026-10-29T09:28:52.722004Z'
+publishDate: '2026-12-20T16:31:53.465028Z'
 publication_types:
 - chapter
 publication: '*Heterogeneity of Function in Numerical Cognition*'

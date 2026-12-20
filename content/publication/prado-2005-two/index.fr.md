@@ -8,7 +8,7 @@ authors:
 - H. Kennedy
 - M.-T. Perenin
 date: '2005-01-01'
-publishDate: '2026-10-29T09:28:52.930112Z'
+publishDate: '2026-12-20T16:31:53.625813Z'
 publication_types:
 - article-journal
 publication: '*Neuron*'

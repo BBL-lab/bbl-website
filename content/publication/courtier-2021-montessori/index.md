@@ -12,7 +12,7 @@ authors:
 - J. Léone
 - J. Prado
 date: '2021-01-01'
-publishDate: '2026-10-29T09:28:52.603498Z'
+publishDate: '2026-12-20T16:31:53.237093Z'
 publication_types:
 - article-journal
 publication: '*Child Development*'

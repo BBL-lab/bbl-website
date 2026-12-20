@@ -4,7 +4,7 @@ title: "The relationship between deductive reasoning and the syntax of language 
 authors:
 - J. Prado
 date: '2018-01-01'
-publishDate: '2026-10-29T09:28:52.728439Z'
+publishDate: '2026-12-20T16:31:53.469476Z'
 publication_types:
 - article-journal
 publication: "*L'année psychologique/Topics in Cognitive Psychology*"

@@ -6,7 +6,7 @@ authors:
 - J. Prado
 - J. R. Booth
 date: '2022-01-01'
-publishDate: '2026-10-29T09:28:52.537841Z'
+publishDate: '2026-12-20T16:31:53.188256Z'
 publication_types:
 - article-journal
 publication: '*Current Opinion in Behavioral Sciences*'

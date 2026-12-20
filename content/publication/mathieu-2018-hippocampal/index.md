@@ -9,7 +9,7 @@ authors:
 - C. Thevenot
 - J. Prado
 date: '2018-01-01'
-publishDate: '2026-10-29T09:28:52.708896Z'
+publishDate: '2026-12-20T16:31:53.388236Z'
 publication_types:
 - article-journal
 publication: '*Developmental Cognitive Neuroscience*'

@@ -4,7 +4,7 @@ authors:
 - M.-L. Gardes
 - J. Prado
 date: '2016-01-01'
-publishDate: '2026-10-29T09:28:52.747809Z'
+publishDate: '2026-12-20T16:31:53.482705Z'
 publication_types:
 - article-journal
 publication: '*Cahiers pédagogiques*'

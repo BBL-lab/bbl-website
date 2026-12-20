@@ -8,7 +8,7 @@ authors:
 - P. Courtier
 - J. Prado
 date: '2021-01-01'
-publishDate: '2026-10-29T09:28:52.576758Z'
+publishDate: '2026-12-20T16:31:53.215326Z'
 publication_types:
 - article-journal
 publication: '*Raisons éducatives*'

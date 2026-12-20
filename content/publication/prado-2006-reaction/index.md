@@ -5,7 +5,7 @@ authors:
 - J. Prado
 - I. A. Noveck
 date: '2006-01-01'
-publishDate: '2026-10-29T09:28:52.904438Z'
+publishDate: '2026-12-20T16:31:53.608634Z'
 publication_types:
 - article-journal
 publication: '*Thinking & Reasoning*'

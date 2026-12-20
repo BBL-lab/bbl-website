@@ -8,7 +8,7 @@ authors:
 - J. Epinat-Duclos
 - J. Prado
 date: '2023-01-01'
-publishDate: '2026-10-29T09:28:52.504783Z'
+publishDate: '2026-12-20T16:31:53.165256Z'
 publication_types:
 - article-journal
 publication: '*Learning and Individual Differences*'
